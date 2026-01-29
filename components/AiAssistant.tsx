@@ -10,7 +10,7 @@ const AiAssistant: React.FC = () => {
     {
       id: '1',
       role: 'model',
-      text: "Hi! I'm the Pebbles AI Assistant. Ask me about our services, how we build apps, or just say hello!",
+      text: "Hi! I'm the NEXTHIRAN AI Assistant. Ask me about our services, how we build apps, or just say hello!",
       timestamp: new Date()
     }
   ]);
@@ -41,7 +41,7 @@ const AiAssistant: React.FC = () => {
       return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const handleSend = async (e?: React.FormEvent, promptText?: string) => {
+  const handleSend = async (e?: React.FormEvent, promptText?: string, predefAnswer?: string) => {
     if (e) e.preventDefault();
     const textToSend = promptText || input;
     
@@ -58,6 +58,19 @@ const AiAssistant: React.FC = () => {
     setInput('');
     setIsLoading(true);
 
+    // If a predefined answer was provided (suggestion chip), show it immediately and skip API.
+    if (predefAnswer) {
+      const botMessage: Message = {
+        id: (Date.now() + 1).toString(),
+        role: 'model',
+        text: predefAnswer,
+        timestamp: new Date()
+      };
+      setMessages(prev => [...prev, botMessage]);
+      setIsLoading(false);
+      return;
+    }
+
     try {
       const apiKey = process.env.API_KEY;
       
@@ -67,7 +80,7 @@ const AiAssistant: React.FC = () => {
              const demoResponse: Message = {
                 id: (Date.now() + 1).toString(),
                 role: 'model',
-                text: "I see you're interested! Since this is a demo environment without a live API key, I can tell you that Pebbles Tech Studio specializes in integrating real AI models like this into your business applications. Contact us to build your own!",
+                text: "I see you're interested! Since this is a demo environment without a live API key, I can tell you that NEXTHIRAN specializes in integrating real AI models like this into your business applications. Contact us to build your own!",
                 timestamp: new Date()
               };
               setMessages(prev => [...prev, demoResponse]);
@@ -81,7 +94,7 @@ const AiAssistant: React.FC = () => {
       const response = await ai.models.generateContent({
         model: 'gemini-3-flash-preview',
         contents: `
-          System: You are a helpful, professional, and slightly witty AI assistant for 'Pebbles Tech Studio'. 
+          System: You are a helpful, professional, and slightly witty AI assistant for 'NEXTHIRAN'. 
           Your company provides Web Dev, Mobile Apps, and Gen AI solutions.
           Keep answers concise (under 80 words) and helpful. 
           Use clear formatting.
@@ -114,10 +127,22 @@ const AiAssistant: React.FC = () => {
   };
 
   const suggestions = [
-    "What services do you offer?",
-    "How much does a website cost?",
-    "Can you build a mobile app?",
-    "Explain your Gen AI solutions"
+    {
+      q: "What services do you offer?",
+      a: "We deliver end-to-end solutions: web development, mobile apps, and Gen AI integrations—design, build, and deploy."
+    },
+    {
+      q: "How much does a website cost?",
+      a: "Costs vary by scope: a basic site starts affordably, while custom platforms depend on features. Contact us for a tailored quote."
+    },
+    {
+      q: "Can you build a mobile app?",
+      a: "Yes — we build native and cross-platform mobile apps, integrating backend services, analytics, and deployment pipelines."
+    },
+    {
+      q: "Explain your Gen AI solutions",
+      a: "We integrate LLMs and smart agents to automate support, generate content, and analyze data while preserving privacy and control."
+    }
   ];
 
   return (
@@ -173,7 +198,7 @@ const AiAssistant: React.FC = () => {
                 <div className="w-3 h-3 bg-red-500 rounded-full"></div>
                 <div className="w-3 h-3 bg-yellow-500 rounded-full"></div>
                 <div className="w-3 h-3 bg-green-500 rounded-full"></div>
-                <span className="ml-2 text-sm text-slate-400 font-mono">pebbles-ai-agent.exe</span>
+                <span className="ml-2 text-sm text-slate-400 font-mono">next-ai-agent.exe</span>
             </div>
 
             <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-slate-900/90 scrollbar-thin scrollbar-thumb-pebble-700 scrollbar-track-transparent">
@@ -215,21 +240,21 @@ const AiAssistant: React.FC = () => {
                   {suggestions.map((s, i) => (
                     <button 
                       key={i}
-                      onClick={() => handleSend(undefined, s)}
+                      onClick={() => handleSend(undefined, s.q, s.a)}
                       disabled={isLoading}
                       className="whitespace-nowrap px-3 py-1.5 rounded-full bg-slate-700 text-xs text-slate-300 hover:bg-accent-600 hover:text-white transition-colors border border-slate-600 flex-shrink-0"
                     >
-                      {s}
+                      {s.q}
                     </button>
                   ))}
                </div>
 
-               <form onSubmit={(e) => handleSend(e)} className="relative">
+               {/* <form onSubmit={(e) => handleSend(e)} className="relative">
                 <input
                   type="text"
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
-                  placeholder="Ask Pebbles AI something..."
+                  placeholder="Ask NEXTHIRAN AI something..."
                   className="w-full bg-slate-900 text-white pl-4 pr-12 py-3 rounded-xl border border-slate-700 focus:outline-none focus:border-accent-500 focus:ring-1 focus:ring-accent-500 placeholder-slate-500"
                 />
                 <button 
@@ -239,7 +264,7 @@ const AiAssistant: React.FC = () => {
                 >
                   <Send size={18} />
                 </button>
-              </form>
+              </form> */}
             </div>
           </RevealOnScroll>
         </div>

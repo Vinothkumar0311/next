@@ -58,7 +58,7 @@ const Contact: React.FC = () => {
                     <Mail size={20} />
                 </div>
                 <h4 className="font-bold text-slate-900">Email Us</h4>
-                <p className="text-slate-500 text-sm mt-1">hello@pebblestech.com</p>
+                <p className="text-slate-500 text-sm mt-1">hello@nexthiran.com</p>
             </div>
             
             <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 transform hover:scale-105 transition-transform duration-300">

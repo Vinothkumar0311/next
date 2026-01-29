@@ -8,14 +8,14 @@ const Footer: React.FC = () => {
         <div className="grid md:grid-cols-4 gap-8 mb-8">
             <div className="col-span-1 md:col-span-2">
                 <div className="flex items-center gap-2 mb-4">
-                     <div className="w-8 h-8 flex items-center justify-center relative">
+                     {/* <div className="w-8 h-8 flex items-center justify-center relative">
                         <div className="absolute w-5 h-3 bg-white rounded-full top-2 left-0 transform -rotate-12"></div>
                         <div className="absolute w-4 h-2 bg-accent-500 rounded-full bottom-2 right-0 transform rotate-6"></div>
-                    </div>
-                    <span className="font-display font-bold text-2xl text-white">Pebbles</span>
+                    </div> */}
+                    <span className="font-display font-bold text-2xl text-white">NEXTHIRAN</span>
                 </div>
                 <p className="text-sm leading-relaxed max-w-xs mb-6">
-                    Pebbles Tech Studio provides world-class IT solutions. We transform complex challenges into smooth, elegant digital products.
+                    NEXTHIRAN provides world-class IT solutions. We transform complex challenges into smooth, elegant digital products.
                 </p>
                 <div className="flex space-x-4">
                     <a href="#" className="text-slate-400 hover:text-white transition-colors"><Linkedin size={20} /></a>
@@ -47,7 +47,7 @@ const Footer: React.FC = () => {
         </div>
         
         <div className="border-t border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm">
-            <p>&copy; {new Date().getFullYear()} Pebbles Tech Studio. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} NEXTHIRAN. All rights reserved.</p>
             <div className="flex space-x-6 mt-4 md:mt-0">
                 <a href="#" className="hover:text-white">Privacy Policy</a>
                 <a href="#" className="hover:text-white">Terms of Service</a>

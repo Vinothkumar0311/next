@@ -39,13 +39,13 @@ const services: Service[] = [
     icon: <TrendingUp size={32} />,
     features: ['SEO & SEM', 'Social Media Growth', 'Performance Analytics']
   },
-  {
-    id: 'cloud',
-    title: 'Cloud & DevOps',
-    description: 'Scalable cloud infrastructure and automated pipelines to accelerate deployment and ensure reliability.',
-    icon: <Cloud size={32} />,
-    features: ['AWS / Azure / GCP', 'CI/CD Pipelines', 'Kubernetes']
-  },
+  // {
+  //   id: 'cloud',
+  //   title: 'Cloud & DevOps',
+  //   description: 'Scalable cloud infrastructure and automated pipelines to accelerate deployment and ensure reliability.',
+  //   icon: <Cloud size={32} />,
+  //   features: ['AWS / Azure / GCP', 'CI/CD Pipelines', 'Kubernetes']
+  // },
   {
     id: 'analytics',
     title: 'Data Analytics',
@@ -53,20 +53,14 @@ const services: Service[] = [
     icon: <BarChart3 size={32} />,
     features: ['BI Dashboards', 'Data Warehousing', 'Predictive Analytics']
   },
-  {
-    id: 'security',
-    title: 'Cybersecurity',
-    description: 'Comprehensive security assessments and robust protection strategies to safeguard your digital assets.',
-    icon: <Shield size={32} />,
-    features: ['Penetration Testing', 'Security Audits', 'Compliance (GDPR/HIPAA)']
-  },
-  {
-    id: 'blockchain',
-    title: 'Blockchain Solutions',
-    description: 'Secure, decentralized applications and smart contracts building trust and transparency into your transactions.',
-    icon: <Blocks size={32} />,
-    features: ['Smart Contracts', 'DeFi DApps', 'Private Blockchains']
-  },
+  // {
+  // {
+  //   id: 'blockchain',
+  //   title: 'Blockchain Solutions',
+  //   description: 'Secure, decentralized applications and smart contracts building trust and transparency into your transactions.',
+  //   icon: <Blocks size={32} />,
+  //   features: ['Smart Contracts', 'DeFi DApps', 'Private Blockchains']
+  // },
   {
     id: 'product',
     title: 'Product Design',

@@ -47,7 +47,7 @@ const Hero: React.FC = () => {
       ></div>
 
       {/* <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative"> */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative translate-y-14">
+      <div className="max-w-9xl mx-auto px-6 sm:px-6 lg:px-2 relative translate-y-24">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
           <RevealOnScroll className="space-y-8 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pebble-100 text-pebble-700 text-xs font-semibold uppercase tracking-wider">
@@ -62,7 +62,7 @@ const Hero: React.FC = () => {
             </h1>
 
             <p className="text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-              We are Pebbles Tech Studio. We craft robust websites, innovative mobile apps, and cutting-edge Gen AI solutions that stand the test of time.
+              We are NEXTHIRAN. We craft robust websites, innovative mobile apps, and cutting-edge Gen AI solutions that stand the test of time.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
@@ -140,7 +140,7 @@ const Hero: React.FC = () => {
       </div>
 
       {/* Use the separate StickmanStory component */}
-      <StickmanStory />
+      {/* <StickmanStory /> */}
     </section>
   );
 };

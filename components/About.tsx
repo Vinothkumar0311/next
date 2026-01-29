@@ -29,8 +29,8 @@ const About: React.FC = () => {
                     Solid Foundations for Agile Growth.
                 </h3>
                 <p className="text-slate-600 text-lg leading-relaxed">
-                    Just as pebbles are shaped by water over time to become smooth and resilient, 
-                    <span className="font-bold text-slate-900"> Pebbles Tech Studio</span> refines complex technologies into smooth, user-friendly experiences.
+                    Just as NEXTHIRAN are shaped by water over time to become smooth and resilient, 
+                    <span className="font-bold text-slate-900"> NEXTHIRAN</span> refines complex technologies into smooth, user-friendly experiences.
                 </p>
                 <p className="text-slate-600 leading-relaxed">
                     We are a team of passionate engineers, designers, and AI specialists. We believe that every digital product should be robust in architecture but fluid in user experience. Whether it's a mobile app for a startup or an enterprise Gen AI solution, we bring precision and creativity to the table.

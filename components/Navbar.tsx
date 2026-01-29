@@ -57,13 +57,13 @@ const Navbar: React.FC = () => {
             onClick={handleNavClick}
           >
             {/* Using an icon abstraction for the logo stones */}
-            <div className="relative w-10 h-10 flex items-center justify-center transition-transform group-hover:scale-105">
+            {/* <div className="relative w-10 h-10 flex items-center justify-center transition-transform group-hover:scale-105">
               <div className="absolute w-6 h-4 bg-pebble-600 rounded-full top-2 left-0 transform -rotate-12 opacity-90"></div>
               <div className="absolute w-5 h-3 bg-accent-500 rounded-full bottom-2 right-0 transform rotate-6 opacity-90"></div>
-            </div>
+            </div> */}
             <div className="flex flex-col">
-              <span className="font-display font-bold text-xl leading-none tracking-tight text-slate-900 group-hover:text-pebble-800 transition-colors">Pebbles</span>
-              <span className="text-[0.65rem] font-semibold tracking-widest text-pebble-500 uppercase">Tech Studio</span>
+              <span className="font-display font-bold text-xl leading-none tracking-tight text-slate-900 group-hover:text-pebble-800 transition-colors">NEXTHIRAN</span>
+              {/* <span className="text-[0.65rem] font-semibold tracking-widest text-pebble-500 uppercase">Tech Studio</span> */}
             </div>
           </a>
 
